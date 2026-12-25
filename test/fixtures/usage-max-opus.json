@@ -1,0 +1,9 @@
+{
+  "five_hour": { "utilization": 82, "resets_at": "2026-12-14T21:40:00Z" },
+  "seven_day": { "utilization": 91, "resets_at": "2026-12-17T12:00:00Z" },
+  "seven_day_oauth_apps": { "utilization": 10, "resets_at": "2026-12-17T12:00:00Z" },
+  "seven_day_opus": { "utilization": 55.6, "resets_at": "2026-12-17T12:00:00Z" },
+  "seven_day_sonnet": { "utilization": 12, "resets_at": "2026-12-17T12:00:00Z" },
+  "seven_day_fable_beta": { "utilization": 3, "resets_at": null },
+  "some_new_field": { "foo": "bar" }
+}

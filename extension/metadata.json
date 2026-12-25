@@ -1,0 +1,8 @@
+{
+  "uuid": "claude-usage@local",
+  "name": "Uso de Claude",
+  "description": "Muestra en la barra superior el uso de tu suscripción de Claude: sesión de 5 h, límite semanal, reinicios e historial.",
+  "version-name": "0.1.0",
+  "shell-version": ["48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.claude-usage"
+}

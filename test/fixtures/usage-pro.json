@@ -1,0 +1,7 @@
+{
+  "five_hour": { "utilization": 42.0, "resets_at": "2026-12-14T21:40:00.000000+00:00" },
+  "seven_day": { "utilization": 63.4, "resets_at": "2026-12-17T12:00:00.000000+00:00" },
+  "seven_day_oauth_apps": null,
+  "seven_day_opus": null,
+  "extra_usage": null
+}

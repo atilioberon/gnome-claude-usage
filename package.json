@@ -1,0 +1,11 @@
+{
+  "name": "gnome-claude-usage",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "description": "Extensión de GNOME Shell que muestra el uso de la suscripción de Claude",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js && python3 -B test/test_firefox_session.py"
+  }
+}

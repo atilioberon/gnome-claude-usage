@@ -1,0 +1,62 @@
+.claude-usage-panel { spacing: 4px; }
+.claude-usage-badge {
+  font-size: 0.85em; font-weight: bold;
+  border-radius: 99px; padding: 1px 7px;
+}
+
+.claude-usage-root { width: 340px; padding: 10px 14px; spacing: 12px; }
+.claude-usage-content { spacing: 12px; }
+.claude-usage-header { spacing: 10px; }
+.claude-usage-title { font-size: 1.1em; font-weight: bold; }
+.claude-usage-sub { spacing: 6px; }
+.claude-usage-plan {
+  background-color: #7542E5; color: #fff;
+  font-size: 0.8em; font-weight: bold;
+  border-radius: 99px; padding: 1px 8px;
+}
+.claude-usage-org { padding: 0 4px; border-radius: 6px; }
+.claude-usage-org:hover, .claude-usage-org:focus { background-color: rgba(171, 113, 255, 0.2); }
+.claude-usage-icon-button { padding: 8px; border-radius: 99px; }
+.claude-usage-icon-button:hover, .claude-usage-icon-button:focus { background-color: rgba(171, 113, 255, 0.2); }
+
+.claude-usage-card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 16px; padding: 14px; spacing: 8px;
+}
+.light .claude-usage-card { background-color: rgba(91, 75, 219, 0.06); }
+.claude-usage-session { spacing: 16px; }
+.claude-usage-weekly { spacing: 14px; }
+.claude-usage-row { spacing: 5px; }
+
+.claude-usage-heading { font-weight: bold; }
+.claude-usage-muted { font-size: 0.92em; color: #bfbfc9; }
+.claude-usage-hint, .claude-usage-foot { font-size: 0.85em; color: #a0a0ad; }
+.light .claude-usage-muted { color: #5b5b66; }
+.light .claude-usage-hint, .light .claude-usage-foot { color: #6b6b78; }
+.claude-usage-hint.today { color: #ab71ff; font-weight: bold; }
+.light .claude-usage-hint.today { color: #7542e5; }
+
+.claude-usage-ring { width: 104px; height: 104px; }
+.claude-usage-big { font-size: 1.8em; font-weight: bold; }
+.claude-usage-percent { font-size: 1.4em; font-weight: bold; }
+.claude-usage-level { font-size: 0.85em; font-weight: bold; }
+.claude-usage-root .warn { color: #ffbd4f; }
+.claude-usage-root .crit { color: #ff6a88; }
+.claude-usage-root.light .warn { color: #b45309; }
+.claude-usage-root.light .crit { color: #e22850; }
+
+.claude-usage-chart { spacing: 8px; }
+.claude-usage-day { spacing: 4px; }
+.claude-usage-column { height: 72px; }
+
+.claude-usage-actions { spacing: 8px; padding-top: 4px; }
+.claude-usage-button {
+  border-radius: 99px; padding: 6px 14px; font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+.claude-usage-button:hover, .claude-usage-button:focus { background-color: rgba(255, 255, 255, 0.2); }
+.light .claude-usage-button { background-color: rgba(91, 75, 219, 0.12); }
+.light .claude-usage-button:hover, .light .claude-usage-button:focus { background-color: rgba(91, 75, 219, 0.2); }
+.claude-usage-button.primary, .light .claude-usage-button.primary { background-color: #7542E5; color: #fff; }
+.claude-usage-button.primary:hover, .claude-usage-button.primary:focus,
+.light .claude-usage-button.primary:hover, .light .claude-usage-button.primary:focus { background-color: #8b5cf0; }
